@@ -1,2 +1,0 @@
-# pawskart-privacy
-pawskart privacy
